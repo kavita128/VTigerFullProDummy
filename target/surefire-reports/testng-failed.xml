@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="Opportunities.OppertuitywithdeleteTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="LoginToApp"/>
+          <include name="launchBrowser"/>
+          <include name="connectToDB"/>
+          <include name="LoggedOutFromApp"/>
+          <include name="DisConnectDB"/>
+          <include name="OppertuitywithdeleteTest"/>
+        </methods>
+      </class> <!-- Opportunities.OppertuitywithdeleteTest -->
+      <class name="DataDriveTestig.AssertioClassTest">
+        <methods>
+          <include name="Assert"/>
+        </methods>
+      </class> <!-- DataDriveTestig.AssertioClassTest -->
+      <class name="Opportunities.CreateOpportunitiesTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="CreateOpportunitiesTest"/>
+          <include name="LoginToApp"/>
+          <include name="connectToDB"/>
+          <include name="launchBrowser"/>
+          <include name="ImpactedReg"/>
+          <include name="LoggedOutFromApp"/>
+          <include name="DisConnectDB"/>
+        </methods>
+      </class> <!-- Opportunities.CreateOpportunitiesTest -->
+      <class name="DataDriveTestig.SampleTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="LoginToApp"/>
+          <include name="connectToDB"/>
+          <include name="launchBrowser"/>
+          <include name="sampleTest"/>
+          <include name="LoggedOutFromApp"/>
+          <include name="DisConnectDB"/>
+        </methods>
+      </class> <!-- DataDriveTestig.SampleTest -->
+      <class name="vadore.CreateVendorAccountTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="LoginToApp"/>
+          <include name="launchBrowser"/>
+          <include name="CreateVendorAccountTest"/>
+          <include name="connectToDB"/>
+          <include name="LoggedOutFromApp"/>
+          <include name="DisConnectDB"/>
+        </methods>
+      </class> <!-- vadore.CreateVendorAccountTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
